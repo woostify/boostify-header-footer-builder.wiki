@@ -29,7 +29,7 @@ In **header.php** file you can add the code below to render the custom header fr
 In **footer.php** file you can add the code below to render the custom header from the plugin 
 ```php
 <?php if (  function_exists( 'boostify_footer_active' ) && boostify_footer_active() == true ): ?>
-	<?php echo boostify_get_footer_template(); //Custom header ?>
+	<?php echo boostify_get_footer_template(); //Custom footer ?>
 <?php else: ?>
      <!-- Footer of theme -->
 <?php endif; ?>
