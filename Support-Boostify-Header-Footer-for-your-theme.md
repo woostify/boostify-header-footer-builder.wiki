@@ -3,7 +3,11 @@ If you are a theme developer, you can support for Boostify Header Footer easily!
 The main idea here is allowing the plugin to render the header/footer to replace the default header footer of the theme.
 
 #### Removing the Unsupported theme warning from the Admin
-Add the code below to **functions.php** file
+In **your-theme/functions.php** file, add the code below to the function that use after_setup_theme() hook
+```php
+add_theme_support( 'boostify-header-footer' );
+```
+If you use **child theme**, add the code below to child-theme/functions.php
 ```php
 function boostify_header_footer_support() {
 	add_theme_support( 'boostify-header-footer' );
@@ -11,7 +15,6 @@ function boostify_header_footer_support() {
 
 add_action( 'after_setup_theme', 'boostify_header_footer_support' );
 ```
-
 #### Support Custom Header
 In **header.php** file you can add the code below to render the custom header from the plugin 
 ```php
