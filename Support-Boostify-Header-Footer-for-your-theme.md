@@ -18,8 +18,8 @@ add_action( 'after_setup_theme', 'boostify_header_footer_support' );
 #### Support Custom Header
 In **header.php** file you can add the code below to render the custom header from the plugin 
 ```php
-<?php if (  function_exists( 'boostify_header_active' ) && boostify_header_active() == true ): ?>
-	<?php echo boostify_get_header_template(); //Custom header ?>
+<?php if (  function_exists( 'boostify_header_active' ) && boostify_header_active() ): ?>
+	<?php boostify_get_header_template(); //Custom header ?>
 <?php else: ?>
      <!-- Header of theme -->
 <?php endif; ?>
@@ -28,8 +28,8 @@ In **header.php** file you can add the code below to render the custom header fr
 #### Support Custom Footer
 In **footer.php** file you can add the code below to render the custom header from the plugin 
 ```php
-<?php if (  function_exists( 'boostify_footer_active' ) && boostify_footer_active() == true ): ?>
-	<?php echo boostify_get_footer_template(); //Custom footer ?>
+<?php if (  function_exists( 'boostify_footer_active' ) && boostify_footer_active() ): ?>
+	<?php boostify_get_footer_template(); //Custom header ?>
 <?php else: ?>
      <!-- Footer of theme -->
 <?php endif; ?>
